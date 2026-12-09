@@ -1,2 +1,1 @@
-# AmpSis
-Ampliacion de Sistemas DAW.
+Primer edicion fichero.
